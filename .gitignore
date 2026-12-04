@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor
+.vscode/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.log
+*.tmp
+
+# Secrets
+.env
+
+# Windows
+Thumbs.db
+Desktop.ini
