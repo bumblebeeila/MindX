@@ -1,0 +1,7 @@
+abc
+edit
+print("Hello World")
+tasks.txt
+test\n\n\\\n\\n\n\n\\n
+\n
+\\n
