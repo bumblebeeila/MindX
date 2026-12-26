@@ -1,0 +1,25 @@
+git config --global alias.s "status -sb"
+git config --global alias.a "add"
+git config --global alias.aa "add -A"
+git config --global alias.c "commit"
+git config --global alias.cm "commit -m"
+git config --global alias.co "checkout"
+git config --global alias.sw "switch"
+git config --global alias.b "branch"
+git config --global alias.d "diff"
+git config --global alias.ds "diff --staged"
+git config --global alias.l "log --oneline --graph --decorate --all"
+git config --global alias.p "push"
+git config --global alias.pl "pull --ff-only"
+
+git s
+git aa
+git cm "Improve rendering performance"
+git p
+
+| Command | Purpose |
+|---|---|
+| `git config --global core.fsmonitor true` | Uses a filesystem monitor instead of repeatedly scanning files for changes. |
+| `git config --global core.untrackedCache true` | Caches information about untracked files. |
+| `git config --global feature.manyFiles true` | Enables several optimizations for repositories with many files. |
+| `git maintenance start` | Schedules background repository maintenance. |
