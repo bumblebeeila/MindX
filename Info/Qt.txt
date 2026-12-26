@@ -1,0 +1,48 @@
+https://hungtranpm.com/c/PV%C4%90-C4K-PTA12
+
+template {
+    from PyQt6 import uic
+    from PyQt6.QtWidgets import QApplication, QMainWindow
+
+    class MainWindow(QMainWindow):
+
+        def __init__(self):
+            super().__init__()
+            uic.loadUi("widget_lab.ui", self)
+
+    app = QApplication([])
+
+    window = MainWindow()
+    window.show()
+
+    app.exec() }
+
+QPushButton {
+    background-color: #5b4cf0;
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    padding: 10px; }
+
+QLineEdit {
+    background-color: white;
+    color: #172033;
+    border: 1px solid #d7ddea;
+    border-radius: 10px;
+    padding: 9px; }
+
+QLabel {
+    color: #3f35b5;
+    font-size: 18px;
+    font-weight: 800; }
+
+QComboBox {
+    background-color: white;
+    color: #172033;
+    border: 1px solid #d7ddea;
+    border-radius: 10px;
+    padding: 9px; }
+
+QPushButton:hover
+QPushButton:pressed

@@ -6,19 +6,45 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>1072</width>
-    <height>842</height>
+    <width>1099</width>
+    <height>824</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>MainWindow</string>
   </property>
   <property name="styleSheet">
-   <string notr="true">QWidget {
-	selection-background-color: #CFCCFA;
-}</string>
+   <string notr="true"/>
   </property>
   <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">
+QLineEdit {
+    background-color: white;
+    color: #172033;
+    border: 1px solid #E7EBEA;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+QLineEdit:hover {
+	border: 1px solid #DCD9E0;
+}
+
+QLineEdit:focus {
+	 border: 1px solid #70A0A0;
+}
+
+QLabel, QCheckBox, QLineEdit {
+    color: #181C1C;
+}
+/*
+color: #005C55;
+background-color:#FFFFFF;
+padding-left: 10px;
+padding-right: 10px;
+*/</string>
+   </property>
    <layout class="QGridLayout" name="gridLayout">
     <property name="leftMargin">
      <number>0</number>
@@ -35,113 +61,29 @@
     <item row="0" column="0">
      <widget class="QStackedWidget" name="stackedWidget">
       <property name="currentIndex">
-       <number>1</number>
+       <number>0</number>
       </property>
-      <widget class="QWidget" name="Test">
-       <layout class="QGridLayout" name="gridLayout_2">
-        <item row="0" column="0">
-         <widget class="QSplitter" name="splitter">
-          <property name="styleSheet">
-           <string notr="true">background-color: rgb(241, 244, 243);</string>
-          </property>
-          <property name="orientation">
-           <enum>Qt::Horizontal</enum>
-          </property>
-          <widget class="QWidget" name="widget" native="true">
-           <property name="styleSheet">
-            <string notr="true">background-color: rgb(255, 255, 255);</string>
-           </property>
-           <layout class="QVBoxLayout" name="verticalLayout">
-            <item>
-             <widget class="QProgressBar" name="progressBar">
-              <property name="value">
-               <number>24</number>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QProgressBar" name="progressBar_2">
-              <property name="value">
-               <number>24</number>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QProgressBar" name="progressBar_3">
-              <property name="value">
-               <number>24</number>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <spacer name="verticalSpacer">
-              <property name="orientation">
-               <enum>Qt::Vertical</enum>
-              </property>
-              <property name="sizeHint" stdset="0">
-               <size>
-                <width>20</width>
-                <height>40</height>
-               </size>
-              </property>
-             </spacer>
-            </item>
-           </layout>
-          </widget>
-          <widget class="QWidget" name="widget_2" native="true">
-           <property name="styleSheet">
-            <string notr="true">background-color: rgb(221, 221, 221)</string>
-           </property>
-           <layout class="QVBoxLayout" name="verticalLayout_2">
-            <item>
-             <spacer name="verticalSpacer_2">
-              <property name="orientation">
-               <enum>Qt::Vertical</enum>
-              </property>
-              <property name="sizeHint" stdset="0">
-               <size>
-                <width>20</width>
-                <height>40</height>
-               </size>
-              </property>
-             </spacer>
-            </item>
-            <item>
-             <widget class="QPushButton" name="pushButton">
-              <property name="text">
-               <string>PushButton</string>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QPushButton" name="pushButton_2">
-              <property name="text">
-               <string>PushButton</string>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QPushButton" name="pushButton_3">
-              <property name="text">
-               <string>PushButton</string>
-              </property>
-             </widget>
-            </item>
-           </layout>
-          </widget>
-         </widget>
-        </item>
-       </layout>
-      </widget>
-      <widget class="QWidget" name="Access">
+      <widget class="QWidget" name="wgt_Access">
        <property name="autoFillBackground">
         <bool>false</bool>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: #F7FAF8;</string>
+        <string notr="true">#FrameLogin {
+	background-color: #F7FAF8;
+	border: 2px solid #DAE1DF;
+	border-radius: 20px;
+}
+
+#FrameLogin &gt; * {
+	background-color: #F7FAF8;
+}
+
+#FrameLogin &gt; QWidget {
+    border-radius: 17px;
+}</string>
        </property>
-       <layout class="QGridLayout" name="gridLayout_4">
-        <item row="0" column="3">
+       <layout class="QGridLayout" name="gridLayout_2">
+        <item row="0" column="1">
          <spacer name="verticalSpacer_4">
           <property name="orientation">
            <enum>Qt::Vertical</enum>
@@ -154,7 +96,7 @@
           </property>
          </spacer>
         </item>
-        <item row="1" column="2">
+        <item row="1" column="0">
          <spacer name="horizontalSpacer_2">
           <property name="orientation">
            <enum>Qt::Horizontal</enum>
@@ -170,7 +112,7 @@
           </property>
          </spacer>
         </item>
-        <item row="1" column="4">
+        <item row="1" column="3">
          <spacer name="horizontalSpacer">
           <property name="orientation">
            <enum>Qt::Horizontal</enum>
@@ -186,7 +128,7 @@
           </property>
          </spacer>
         </item>
-        <item row="2" column="3">
+        <item row="2" column="1">
          <spacer name="verticalSpacer_3">
           <property name="orientation">
            <enum>Qt::Vertical</enum>
@@ -199,20 +141,8 @@
           </property>
          </spacer>
         </item>
-        <item row="1" column="3">
-         <widget class="QStackedWidget" name="FrameLogin">
-          <property name="sizePolicy">
-           <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
-            <horstretch>0</horstretch>
-            <verstretch>0</verstretch>
-           </sizepolicy>
-          </property>
-          <property name="minimumSize">
-           <size>
-            <width>700</width>
-            <height>400</height>
-           </size>
-          </property>
+        <item row="1" column="1">
+         <widget class="QFrame" name="frm_Access">
           <property name="styleSheet">
            <string notr="true">* {
 	background-color: #FFFFFF;
@@ -227,98 +157,64 @@
     border-radius: 17px;
 }</string>
           </property>
-          <property name="currentIndex">
-           <number>0</number>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
           </property>
-          <widget class="QWidget" name="Login">
-           <property name="styleSheet">
-            <string notr="true">QLineEdit {
-    background-color: white;
-    color: #172033;
-    border: 1px solid #E7EBEA;
-    border-radius: 8px;
-    padding: 8px;
-}
-
-QLineEdit:hover {
-	border: 1px solid #DCD9E0;
-}
-
-QLineEdit:focus {
-	 border: 1px solid #70A0A0;
-}</string>
-           </property>
-           <layout class="QVBoxLayout" name="verticalLayout_6">
-            <item>
-             <widget class="QFrame" name="Switch">
-              <property name="sizePolicy">
-               <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
-                <horstretch>0</horstretch>
-                <verstretch>0</verstretch>
-               </sizepolicy>
-              </property>
-              <property name="minimumSize">
-               <size>
-                <width>220</width>
-                <height>41</height>
-               </size>
-              </property>
-              <property name="styleSheet">
-               <string notr="true">background-color: #F1F4F3;
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_6">
+           <item>
+            <widget class="QFrame" name="frm_Switch">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="minimumSize">
+              <size>
+               <width>220</width>
+               <height>41</height>
+              </size>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">background-color: #F1F4F3;
 border: 1px solid #DDE4E2;
 border-radius: 8px;</string>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Raised</enum>
+             </property>
+             <layout class="QHBoxLayout" name="horizontalLayout_8">
+              <property name="spacing">
+               <number>1</number>
               </property>
-              <property name="frameShape">
-               <enum>QFrame::StyledPanel</enum>
+              <property name="leftMargin">
+               <number>2</number>
               </property>
-              <property name="frameShadow">
-               <enum>QFrame::Raised</enum>
+              <property name="topMargin">
+               <number>2</number>
               </property>
-              <layout class="QHBoxLayout" name="horizontalLayout">
-               <property name="spacing">
-                <number>1</number>
-               </property>
-               <property name="leftMargin">
-                <number>2</number>
-               </property>
-               <property name="topMargin">
-                <number>2</number>
-               </property>
-               <property name="rightMargin">
-                <number>2</number>
-               </property>
-               <property name="bottomMargin">
-                <number>2</number>
-               </property>
-               <item>
-                <widget class="QLabel" name="lbl_Login">
-                 <property name="sizePolicy">
-                  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
-                   <horstretch>0</horstretch>
-                   <verstretch>0</verstretch>
-                  </sizepolicy>
-                 </property>
-                 <property name="styleSheet">
-                  <string notr="true">color: #005C55;
-background-color:#FFFFFF;
-padding-left: 10px;
-padding-right: 10px;</string>
-                 </property>
-                 <property name="text">
-                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Đăng nhập&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
-                 </property>
-                </widget>
-               </item>
-               <item>
-                <widget class="QPushButton" name="btn_SignUp">
-                 <property name="sizePolicy">
-                  <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
-                   <horstretch>0</horstretch>
-                   <verstretch>0</verstretch>
-                  </sizepolicy>
-                 </property>
-                 <property name="styleSheet">
-                  <string notr="true">#btn_SignUp {
+              <property name="rightMargin">
+               <number>2</number>
+              </property>
+              <property name="bottomMargin">
+               <number>2</number>
+              </property>
+              <item>
+               <widget class="QPushButton" name="btn_SignUp_3">
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">#btn_SignUp {
     background-color: transparent;
     border: 1px solid transparent;
     outline: none;
@@ -334,222 +230,1055 @@ padding-right: 10px;</string>
 	border-style: solid;
 	border: 2px solid rgba(230, 230, 230, 200);
 }</string>
-                 </property>
-                 <property name="text">
-                  <string>Đăng ký tài khoản</string>
-                 </property>
-                </widget>
-               </item>
-              </layout>
-             </widget>
-            </item>
-            <item>
-             <layout class="QVBoxLayout" name="verticalLayout_3">
-              <item>
-               <widget class="QLabel" name="label_2">
-                <property name="styleSheet">
-                 <string notr="true">color: #181C1C;
-font: 15pt &quot;MS Shell Dlg 2&quot;;
-padding-top: 10px;
-padding-bottom: 5px;</string>
                 </property>
                 <property name="text">
-                 <string>Chào mừng trở lại</string>
+                 <string>Đăng nhập</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QLabel" name="label_3">
+               <widget class="QPushButton" name="btn_SignUp_4">
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
+                </property>
                 <property name="styleSheet">
-                 <string notr="true">padding-left: 2px;
-color: #3E4947;</string>
+                 <string notr="true">#btn_SignUp {
+    background-color: transparent;
+    border: 1px solid transparent;
+    outline: none;
+    color: #3E4947;
+    padding: 0px 12px;
+    font-weight: 500;
+    font-size: 8pt;
+}
+
+
+#btn_SignUp:hover {
+	color: #1F534E;
+	border-style: solid;
+	border: 2px solid rgba(230, 230, 230, 200);
+}</string>
                 </property>
                 <property name="text">
-                 <string>Đăng nhập để tiếp tục chuỗi ngày tập trung và tích lũy EXP của bạn</string>
+                 <string>Đăng ký tài khoản</string>
                 </property>
                </widget>
-              </item>
-              <item>
-               <spacer name="verticalSpacer_5">
-                <property name="orientation">
-                 <enum>Qt::Vertical</enum>
-                </property>
-                <property name="sizeHint" stdset="0">
-                 <size>
-                  <width>20</width>
-                  <height>20</height>
-                 </size>
-                </property>
-               </spacer>
               </item>
              </layout>
-            </item>
-            <item>
-             <widget class="QWidget" name="widget_3" native="true">
-              <layout class="QVBoxLayout" name="verticalLayout_4">
-               <property name="topMargin">
-                <number>12</number>
-               </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QStackedWidget" name="stk_Access">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="minimumSize">
+              <size>
+               <width>700</width>
+               <height>400</height>
+              </size>
+             </property>
+             <property name="styleSheet">
+              <string notr="true"/>
+             </property>
+             <property name="currentIndex">
+              <number>1</number>
+             </property>
+             <widget class="QWidget" name="wgt_Login">
+              <property name="styleSheet">
+               <string notr="true"/>
+              </property>
+              <layout class="QVBoxLayout" name="verticalLayout_14">
                <item>
-                <widget class="QLabel" name="label_4">
-                 <property name="minimumSize">
+                <widget class="QLabel" name="lbl_LI_Greeting">
+                 <property name="styleSheet">
+                  <string notr="true">font: 15pt &quot;MS Shell Dlg 2&quot;;
+padding-top: 10px;
+padding-bottom: 5px;</string>
+                 </property>
+                 <property name="text">
+                  <string>Chào mừng trở lại</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="lbl_LI_Supporting">
+                 <property name="styleSheet">
+                  <string notr="true">padding-left: 2px;
+color: #3E4947;</string>
+                 </property>
+                 <property name="text">
+                  <string>Đăng nhập để tiếp tục chuỗi ngày tập trung và tích lũy EXP của bạn</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <spacer name="verticalSpacer_5">
+                 <property name="orientation">
+                  <enum>Qt::Vertical</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
                   <size>
-                   <width>0</width>
-                   <height>13</height>
+                   <width>20</width>
+                   <height>20</height>
                   </size>
                  </property>
-                 <property name="styleSheet">
-                  <string notr="true">padding: 10px 0px;</string>
-                 </property>
-                 <property name="text">
-                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Email hoặc tài khoản&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
-                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QWidget" name="wgt_LI_Username" native="true">
+                 <layout class="QVBoxLayout" name="verticalLayout_4">
+                  <property name="topMargin">
+                   <number>12</number>
+                  </property>
+                  <item>
+                   <widget class="QLabel" name="lbl_LI_Username">
+                    <property name="minimumSize">
+                     <size>
+                      <width>0</width>
+                      <height>0</height>
+                     </size>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true"/>
+                    </property>
+                    <property name="text">
+                     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Email hoặc tài khoản&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="txt_LI_Username">
+                    <property name="styleSheet">
+                     <string notr="true"/>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
                 </widget>
                </item>
                <item>
-                <widget class="QLineEdit" name="lineEdit">
-                 <property name="styleSheet">
-                  <string notr="true"/>
-                 </property>
+                <widget class="QWidget" name="wgt_LI_Password" native="true">
+                 <layout class="QVBoxLayout" name="verticalLayout_5">
+                  <property name="topMargin">
+                   <number>12</number>
+                  </property>
+                  <item>
+                   <widget class="QLabel" name="lbl_LI_Password">
+                    <property name="text">
+                     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Mật khẩu&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="txt_LI_Password">
+                    <property name="styleSheet">
+                     <string notr="true"/>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
                 </widget>
                </item>
-              </layout>
-             </widget>
-            </item>
-            <item>
-             <widget class="QWidget" name="widget_4" native="true">
-              <layout class="QVBoxLayout" name="verticalLayout_5">
-               <property name="topMargin">
-                <number>12</number>
-               </property>
                <item>
-                <widget class="QLabel" name="label_5">
-                 <property name="text">
-                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Mật khẩu&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
-                 </property>
-                </widget>
-               </item>
-               <item>
-                <widget class="QLineEdit" name="lineEdit_2">
-                 <property name="styleSheet">
-                  <string notr="true"/>
-                 </property>
-                </widget>
-               </item>
-              </layout>
-             </widget>
-            </item>
-            <item>
-             <layout class="QHBoxLayout" name="horizontalLayout_2">
-              <item>
-               <widget class="QCheckBox" name="chk_RememberMe">
-                <property name="styleSheet">
-                 <string notr="true">#chk_RememberMe {
+                <layout class="QHBoxLayout" name="lyt_LI_Other">
+                 <item>
+                  <widget class="QCheckBox" name="chk_LI_RememberMe">
+                   <property name="styleSheet">
+                    <string notr="true">#chk_LI_RememberMe {
 	padding-left: 9px;
 	font: 10pt &quot;MS Shell Dlg 2&quot;;
 }
 
-#chk_RememberMe::indicator {
+#chk_LI_RememberMe::indicator {
 	height: 13px;
 	width: 13px;
 	border-radius: 7px;
 	border: 1px solid #E7EBEA;
 }
 
-#chk_RememberMe::indicator:hover {
+#chk_LI_RememberMe::indicator:hover {
 	border: 1px solid #00625A
 }
 
-#chk_RememberMe::indicator:checked {
+#chk_LI_RememberMe::indicator:checked {
 	background-color: #00625A;
 }</string>
-                </property>
-                <property name="text">
-                 <string>Nhớ máy đã đăng nhập</string>
-                </property>
-               </widget>
-              </item>
-              <item>
-               <spacer name="horizontalSpacer_3">
-                <property name="orientation">
-                 <enum>Qt::Horizontal</enum>
-                </property>
-                <property name="sizeHint" stdset="0">
-                 <size>
-                  <width>40</width>
-                  <height>20</height>
-                 </size>
-                </property>
-               </spacer>
-              </item>
-              <item>
-               <widget class="QPushButton" name="btn_ForgetPass">
-                <property name="styleSheet">
-                 <string notr="true">border-style: none;
+                   </property>
+                   <property name="text">
+                    <string>Nhớ máy đã đăng nhập</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <spacer name="horizontalSpacer_3">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="btn_LI_ForgetPass">
+                   <property name="styleSheet">
+                    <string notr="true">border-style: none;
 color: #00625A;
 padding-top: 9px;
 padding-bottom: 5px;
 padding-right: 9px;
 font: 500 8pt;
 </string>
+                   </property>
+                   <property name="text">
+                    <string>Quên mật khẩu?</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <spacer name="verticalSpacer_6">
+                 <property name="orientation">
+                  <enum>Qt::Vertical</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>20</width>
+                   <height>40</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QPushButton" name="btn_LogIn">
+                 <property name="styleSheet">
+                  <string notr="true">background-color: #005C55;
+color: #FFFFFF;
+font: 500 8pt &quot;MS Shell Dlg 2&quot;;
+padding: 10px;
+border: 1px soild #F8FBFA;
+border-radius: 8px;</string>
+                 </property>
+                 <property name="text">
+                  <string>Đăng nhập ngay</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+             <widget class="QWidget" name="wgt_SignUp">
+              <layout class="QVBoxLayout" name="verticalLayout_15">
+               <item>
+                <widget class="QLabel" name="lbl_Greeting_2">
+                 <property name="styleSheet">
+                  <string notr="true">font: 15pt &quot;MS Shell Dlg 2&quot;;
+padding-top: 10px;
+padding-bottom: 5px;</string>
+                 </property>
+                 <property name="text">
+                  <string>Chào mừng trở lại</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="lbl_Supporting_2">
+                 <property name="styleSheet">
+                  <string notr="true">padding-left: 2px;
+color: #3E4947;</string>
+                 </property>
+                 <property name="text">
+                  <string>Đăng nhập để tiếp tục chuỗi ngày tập trung và tích lũy EXP của bạn</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <spacer name="verticalSpacer_7">
+                 <property name="orientation">
+                  <enum>Qt::Vertical</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>20</width>
+                   <height>23</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QWidget" name="wgt_Username_2" native="true">
+                 <layout class="QVBoxLayout" name="verticalLayout_11">
+                  <property name="topMargin">
+                   <number>12</number>
+                  </property>
+                  <item>
+                   <widget class="QLabel" name="lbl_Username_3">
+                    <property name="minimumSize">
+                     <size>
+                      <width>0</width>
+                      <height>0</height>
+                     </size>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true"/>
+                    </property>
+                    <property name="text">
+                     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Email hoặc tài khoản&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="txt_Username_3">
+                    <property name="styleSheet">
+                     <string notr="true"/>
+                    </property>
+                    <property name="placeholderText">
+                     <string>name@example.com</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item>
+                <widget class="QWidget" name="wgt_Password_3" native="true">
+                 <layout class="QVBoxLayout" name="verticalLayout_13">
+                  <property name="topMargin">
+                   <number>12</number>
+                  </property>
+                  <item>
+                   <widget class="QLabel" name="lbl_Password_4">
+                    <property name="text">
+                     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Xác nhận mật khẩu&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="txt_Password_4">
+                    <property name="styleSheet">
+                     <string notr="true"/>
+                    </property>
+                    <property name="placeholderText">
+                     <string>Nhập lại mật khẩu</string>
+                    </property>
+                    <property name="clearButtonEnabled">
+                     <bool>false</bool>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item>
+                <widget class="QWidget" name="wgt_Password_2" native="true">
+                 <layout class="QVBoxLayout" name="verticalLayout_12">
+                  <property name="topMargin">
+                   <number>12</number>
+                  </property>
+                  <item>
+                   <widget class="QLabel" name="lbl_Password_3">
+                    <property name="text">
+                     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Mật khẩu&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="txt_Password_3">
+                    <property name="styleSheet">
+                     <string notr="true"/>
+                    </property>
+                    <property name="placeholderText">
+                     <string>Tối thiểu 8 ký tự</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="lyt_SU_Other">
+                 <item>
+                  <widget class="QCheckBox" name="chk_SU_RememberMe">
+                   <property name="styleSheet">
+                    <string notr="true">#chk_SU_RememberMe {
+	padding-left: 9px;
+	font: 10pt &quot;MS Shell Dlg 2&quot;;
+}
+
+#chk_SU_RememberMe::indicator {
+	height: 13px;
+	width: 13px;
+	border-radius: 7px;
+	border: 1px solid #E7EBEA;
+}
+
+#chk_SU_RememberMe::indicator:hover {
+	border: 1px solid #00625A
+}
+
+#chk_SU_RememberMe::indicator:checked {
+	background-color: #00625A;
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Ghi nhớ máy này để tự động đăng nhập lần sau</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <spacer name="horizontalSpacer_5">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <spacer name="verticalSpacer_8">
+                 <property name="orientation">
+                  <enum>Qt::Vertical</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>20</width>
+                   <height>23</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QPushButton" name="btn_SignUp">
+                 <property name="styleSheet">
+                  <string notr="true">background-color: #005C55;
+color: #FFFFFF;
+font: 500 8pt &quot;MS Shell Dlg 2&quot;;
+padding: 10px;
+border: 1px soild #F8FBFA;
+border-radius: 8px;</string>
+                 </property>
+                 <property name="text">
+                  <string>Đăng nhập ngay</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout">
+                 <item>
+                  <widget class="QLabel" name="label_6">
+                   <property name="styleSheet">
+                    <string notr="true"/>
+                   </property>
+                   <property name="text">
+                    <string>Đã có tài khoản?</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="btn_ForgetPass_3">
+                   <property name="styleSheet">
+                    <string notr="true">border-style: none;
+color: #00625A;
+font: 500 8pt;
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Đăng nhập ngay</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </widget>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="wgt_Desktop">
+       <property name="styleSheet">
+        <string notr="true">
+QWidget#wgt_Desktop {
+    background: #F1F4F3;
+}
+
+QFrame#frm_Sidebar {
+    background: #EAF0ED;
+    border: 0;
+}
+
+QFrame {
+    background: white;
+    border: 1px solid #DCE5E1;
+    border-radius: 8px;
+}
+
+QLabel {
+    color: #172833;
+    border: 0;
+    background: transparent;
+}
+
+QPushButton {
+    color: #164E49;
+    background: transparent;
+    border: 0;
+    border-radius: 6px;
+    padding: 8px;
+    text-align: left;
+}
+
+QPushButton:hover {
+    background: #DCEAE6;
+}
+</string>
+       </property>
+       <layout class="QHBoxLayout" name="lyt_Desktop">
+        <property name="spacing">
+         <number>0</number>
+        </property>
+        <property name="leftMargin">
+         <number>0</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QFrame" name="frm_Sidebar">
+          <property name="minimumSize">
+           <size>
+            <width>180</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>180</width>
+            <height>16777215</height>
+           </size>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_9">
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_2">
+             <property name="spacing">
+              <number>6</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="lbl_Logo">
+               <property name="minimumSize">
+                <size>
+                 <width>28</width>
+                 <height>28</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>28</width>
+                 <height>28</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">background-color: #005C55;
+border: 1px solid #91B8B4;
+border-radius: 4px;</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_3">
+               <property name="spacing">
+                <number>0</number>
+               </property>
+               <item>
+                <widget class="QLabel" name="lbl_Brand">
+                 <property name="text">
+                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Fun Management&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="lbl_Version">
+                 <property name="text">
+                  <string>Desktop App</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_Home">
+             <property name="text">
+              <string>Trang chủ</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_Upcoming">
+             <property name="text">
+              <string>Việc sắp tới</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_EditTask">
+             <property name="text">
+              <string>Chỉnh sửa công việc</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_Exp">
+             <property name="text">
+              <string>EXP &amp; Tài khoản</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_Games">
+             <property name="text">
+              <string>Trò chơi</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_Settings">
+             <property name="text">
+              <string>Cài đặt</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="spc_Sidebar">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <spacer name="verticalSpacer">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout" stretch="0,0,0,6">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_3">
+               <item>
+                <widget class="QLabel" name="label_2">
+                 <property name="minimumSize">
+                  <size>
+                   <width>0</width>
+                   <height>0</height>
+                  </size>
+                 </property>
+                 <property name="maximumSize">
+                  <size>
+                   <width>36</width>
+                   <height>36</height>
+                  </size>
+                 </property>
+                 <property name="text">
+                  <string/>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_2">
+                 <item>
+                  <widget class="QLabel" name="lbl_Profile">
+                   <property name="text">
+                    <string>Tài khoản</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <layout class="QHBoxLayout" name="horizontalLayout_4">
+                   <item>
+                    <widget class="QLabel" name="label_3">
+                     <property name="text">
+                      <string>Level</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="label_4">
+                     <property name="text">
+                      <string>Exp</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QProgressBar" name="progressBar">
+               <property name="value">
+                <number>24</number>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="Line" name="line">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_5">
+               <item>
+                <widget class="QLabel" name="label_5">
+                 <property name="maximumSize">
+                  <size>
+                   <width>16777215</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                 <property name="text">
+                  <string>Máy: Desktop Qt-Home</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="pushButton">
+                 <property name="maximumSize">
+                  <size>
+                   <width>24</width>
+                   <height>24</height>
+                  </size>
+                 </property>
+                 <property name="text">
+                  <string/>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QStackedWidget" name="stk_Desktop">
+          <property name="styleSheet">
+           <string notr="true">#stk_Desktop, #stk_Desktop * {
+	background-color: #F7FAF8;
+}
+
+QGroupBox {
+    color: #172833;
+    border: 1px solid #DCE5E1;
+    border-radius: 8px;
+    margin-top: 12px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 4px;
+}
+</string>
+          </property>
+          <widget class="QWidget" name="wgt_Home">
+           <layout class="QVBoxLayout" name="lyt_Home">
+            <item>
+             <widget class="QFrame" name="frame_2">
+              <property name="frameShape">
+               <enum>QFrame::StyledPanel</enum>
+              </property>
+              <property name="frameShadow">
+               <enum>QFrame::Raised</enum>
+              </property>
+              <widget class="QWidget" name="horizontalLayoutWidget_5">
+               <property name="geometry">
+                <rect>
+                 <x>160</x>
+                 <y>20</y>
+                 <width>461</width>
+                 <height>80</height>
+                </rect>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_6">
+                <item>
+                 <layout class="QVBoxLayout" name="verticalLayout_8">
+                  <item>
+                   <widget class="QLabel" name="lbl_HomeTitle">
+                    <property name="text">
+                     <string>Trang chủ</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="label">
+                    <property name="text">
+                     <string>TextLabel</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="pushButton_2">
+                  <property name="text">
+                   <string>PushButton</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="wgt_Upcoming">
+           <layout class="QVBoxLayout" name="lyt_Upcoming">
+            <item>
+             <widget class="QLabel" name="lbl_UpcomingTitle">
+              <property name="text">
+               <string>Việc sắp tới &amp; nhắc nhở</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QGroupBox" name="grp_NextDeadline">
+              <property name="maximumSize">
+               <size>
+                <width>16777215</width>
+                <height>75</height>
+               </size>
+              </property>
+              <property name="title">
+               <string>Việc gần nhất</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QGroupBox" name="grp_UpcomingStats">
+              <property name="maximumSize">
+               <size>
+                <width>16777215</width>
+                <height>75</height>
+               </size>
+              </property>
+              <property name="title">
+               <string>Tổng quan</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="lyt_UpcomingContent">
+              <item>
+               <widget class="QGroupBox" name="grp_Schedule">
+                <property name="title">
+                 <string>Lịch trình sắp tới</string>
                 </property>
-                <property name="text">
-                 <string>Quên mật khẩu?</string>
+               </widget>
+              </item>
+              <item>
+               <widget class="QGroupBox" name="grp_Reminders">
+                <property name="title">
+                 <string>Nhắc nhở</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="wgt_EditTask">
+           <layout class="QVBoxLayout" name="lyt_EditTask">
+            <item>
+             <widget class="QLabel" name="lbl_EditTaskTitle">
+              <property name="text">
+               <string>Chỉnh sửa công việc</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="lyt_EditTaskContent">
+              <item>
+               <widget class="QGroupBox" name="grp_TaskList">
+                <property name="title">
+                 <string>Danh sách công việc</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QGroupBox" name="grp_TaskForm">
+                <property name="title">
+                 <string>Chi tiết &amp; thuộc tính công việc</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="wgt_Exp">
+           <layout class="QVBoxLayout" name="lyt_Exp">
+            <item>
+             <widget class="QLabel" name="lbl_ExpTitle">
+              <property name="text">
+               <string>Quản lý EXP &amp; Tài khoản</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QGroupBox" name="grp_ExpProfile">
+              <property name="maximumSize">
+               <size>
+                <width>16777215</width>
+                <height>100</height>
+               </size>
+              </property>
+              <property name="title">
+               <string>Hồ sơ &amp; cấp độ</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="lyt_ExpContent">
+              <item>
+               <widget class="QGroupBox" name="grp_ExpHistory">
+                <property name="title">
+                 <string>Lịch sử EXP</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QGroupBox" name="grp_Devices">
+                <property name="title">
+                 <string>Máy đã ghi nhớ</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="wgt_Games">
+           <layout class="QVBoxLayout" name="lyt_Games">
+            <item>
+             <widget class="QLabel" name="lbl_GamesTitle">
+              <property name="text">
+               <string>Trò chơi</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QGroupBox" name="grp_GameStatus">
+              <property name="maximumSize">
+               <size>
+                <width>16777215</width>
+                <height>75</height>
+               </size>
+              </property>
+              <property name="title">
+               <string>Trò chơi đã mở khóa</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="lyt_GameCards">
+              <item>
+               <widget class="QGroupBox" name="grp_GameOne">
+                <property name="title">
+                 <string>Trò chơi 1</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QGroupBox" name="grp_GameTwo">
+                <property name="title">
+                 <string>Trò chơi 2</string>
                 </property>
                </widget>
               </item>
              </layout>
             </item>
             <item>
-             <spacer name="verticalSpacer_6">
-              <property name="orientation">
-               <enum>Qt::Vertical</enum>
-              </property>
-              <property name="sizeHint" stdset="0">
-               <size>
-                <width>20</width>
-                <height>40</height>
-               </size>
-              </property>
-             </spacer>
-            </item>
-            <item>
-             <widget class="QPushButton" name="btn_LogIn">
-              <property name="styleSheet">
-               <string notr="true">background-color: #005C55;
-color: #FFFFFF;
-font: 500 8pt &quot;MS Shell Dlg 2&quot;;
-padding: 10px;
-border: 1px soild #F8FBFA;
-border-radius: 8px;</string>
-              </property>
-              <property name="text">
-               <string>Đăng nhập ngay</string>
+             <widget class="QGroupBox" name="grp_MemoryGame">
+              <property name="title">
+               <string>Lật thẻ trí nhớ</string>
               </property>
              </widget>
             </item>
            </layout>
           </widget>
-          <widget class="QWidget" name="SignUp">
-           <widget class="QFrame" name="frame">
-            <property name="geometry">
-             <rect>
-              <x>10</x>
-              <y>10</y>
-              <width>241</width>
-              <height>41</height>
-             </rect>
-            </property>
-            <property name="styleSheet">
-             <string notr="true">background-color: #F1F4F3;</string>
-            </property>
-            <property name="frameShape">
-             <enum>QFrame::StyledPanel</enum>
-            </property>
-            <property name="frameShadow">
-             <enum>QFrame::Raised</enum>
-            </property>
-           </widget>
+          <widget class="QWidget" name="wgt_Settings">
+           <layout class="QVBoxLayout" name="lyt_Settings">
+            <item>
+             <widget class="QLabel" name="lbl_SettingsTitle">
+              <property name="text">
+               <string>Cài đặt</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QGroupBox" name="grp_Notifications">
+              <property name="title">
+               <string>Nhắc nhở &amp; âm thanh</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QGroupBox" name="grp_AccountData">
+              <property name="title">
+               <string>Tài khoản &amp; dữ liệu</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
           </widget>
          </widget>
         </item>
@@ -561,15 +1290,11 @@ border-radius: 8px;</string>
   </widget>
  </widget>
  <tabstops>
-  <tabstop>btn_SignUp</tabstop>
-  <tabstop>lineEdit</tabstop>
-  <tabstop>lineEdit_2</tabstop>
-  <tabstop>chk_RememberMe</tabstop>
+  <tabstop>txt_LI_Username</tabstop>
+  <tabstop>txt_LI_Password</tabstop>
+  <tabstop>chk_LI_RememberMe</tabstop>
   <tabstop>btn_LogIn</tabstop>
-  <tabstop>btn_ForgetPass</tabstop>
-  <tabstop>pushButton</tabstop>
-  <tabstop>pushButton_3</tabstop>
-  <tabstop>pushButton_2</tabstop>
+  <tabstop>btn_LI_ForgetPass</tabstop>
  </tabstops>
  <resources/>
  <connections/>

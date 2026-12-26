@@ -1,0 +1,8 @@
+[project]
+name = "mindx"
+version = "0.1.0"
+description = "MindX Python coursework and final project"
+requires-python = ">=3.13"
+dependencies = [
+    "pyqt6>=6.12.1",
+]
